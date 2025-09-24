@@ -1,0 +1,1 @@
+The mini program to bartch get folder names in s3 bucket and compare it with xml ids

@@ -1,0 +1,22 @@
+<feed>
+    <title> Documents</title>
+    <updated>2025-09-23T13:31:21.193+02:00</updated>
+    <author>
+        <name>Author</name>
+    </author>
+    <entry>
+        <id>BOOM-9789462120587</id>
+        <relevance:score>0.0</relevance:score>
+        <title>Omgevingsrecht begrepen</title>
+        <published>2025-09-01T00:00:00.000+02:00</published>
+        <updated>2025-09-23T10:34:09.604+02:00</updated>
+
+    </entry>
+    <entry>
+        <id>BOOM-9789462121409</id>
+        <relevance:score>0.0</relevance:score>
+        <title>Nederlands migratierecht</title>
+        <published>2025-09-01T00:00:00.000+02:00</published>
+        <updated>2025-09-23T10:34:09.604+02:00</updated>
+    </entry>
+</feed>
